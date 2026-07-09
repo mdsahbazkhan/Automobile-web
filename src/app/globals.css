@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf7f1;
+  --foreground: #191a1d;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-poppins);
+
+  /* Automotive brand palette: charcoal, crimson red & warm bronze-gold */
+  --color-ink-950: #0c0d0f;
+  --color-ink-900: #17181b;
+  --color-ink-800: #212226;
+  --color-ink-700: #2f3034;
+  --color-ink-600: #46474c;
+  --color-ink-400: #75726a;
+  --color-ink-200: #e6e0d3;
+  --color-ink-100: #f1ede4;
+
+  --color-brand-red-50: #fdeced;
+  --color-brand-red-400: #ef4a52;
+  --color-brand-red-500: #e21f2b;
+  --color-brand-red-600: #c81624;
+  --color-brand-red-700: #a3111d;
+
+  --color-brand-gold-50: #fbf1de;
+  --color-brand-gold-100: #f6e6c6;
+  --color-brand-gold-200: #edd6a0;
+  --color-brand-gold-400: #e0ab52;
+  --color-brand-gold-500: #c98f34;
+  --color-brand-gold-600: #a9741f;
+  --color-brand-gold-700: #855a17;
+
+  --animate-fade-up: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-fade-in: fade-in 0.6s ease-out forwards;
+  --animate-marquee: marquee 32s linear infinite;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0c0d0f;
+    --foreground: #f1ede4;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-heading), var(--font-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background-color: var(--color-brand-red-500);
+  color: white;
+}
+
+/* Consistent, visible focus ring for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--color-brand-gold-500);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.reveal {
+  opacity: 0;
+}
+
+.reveal.is-visible {
+  animation: var(--animate-fade-up);
+}
+
+.marquee-track {
+  animation: var(--animate-marquee);
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}

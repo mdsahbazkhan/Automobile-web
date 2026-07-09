@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Kamal Automobile Workshop logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e21f2b"/>
+      <stop offset="100%" stop-color="#a3111d"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#bg)"/>
+  <g transform="translate(0,1)">
+    <path d="M10 40 C 8 31, 16 25, 26 24 L 38 23 C 44 22, 48 25, 52 31 L 56 37 C 58 40, 58 42, 58 44 L 58 45 L 10 45 Z" fill="#ffffff"/>
+    <path d="M28 32 L 35 26 L 45 26 L 49 32 Z" fill="#a3111d"/>
+    <circle cx="23" cy="45" r="7" fill="#0c0d0f" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="23" cy="45" r="2.6" fill="#f1ede4"/>
+    <circle cx="46" cy="45" r="7" fill="#0c0d0f" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="46" cy="45" r="2.6" fill="#f1ede4"/>
+    <rect x="14" y="33" width="9" height="3" rx="1.5" fill="#e21f2b"/>
+  </g>
+  <g transform="rotate(38 50 16)" stroke="#c98f34" stroke-width="3.4" stroke-linecap="round" fill="none">
+    <line x1="44" y1="10" x2="56" y2="22"/>
+    <path d="M44 10 a 4 4 0 1 0 -7 0" />
+    <path d="M56 22 a 4 4 0 1 1 7 0" />
+  </g>
+</svg>
