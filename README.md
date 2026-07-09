@@ -1,79 +1,36 @@
-# AutoCare Ranchi - Car Service Website
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-A full-stack car service website with React frontend and Node.js backend.
+## Getting Started
 
-## Project Structure
+First, run the development server:
 
-```
-car-service-garage/
-├── frontend/          # React frontend application
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── ...
-├── backend/           # Node.js backend API
-│   ├── routes/
-│   ├── models/
-│   ├── server.js
-│   └── package.json
-└── README.md
-```
-
-## Quick Start
-
-### Backend Setup
 ```bash
-cd backend
-npm install
-npm start
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-### Frontend Setup
-```bash
-cd frontend
-npm install
-npm start
-```
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Features
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-- **Admin Panel**: Manage services, team, gallery, videos, FAQ, and contact info
-- **Image & Video Upload**: Cloudinary integration for media storage
-- **Responsive Design**: Mobile-first design with Tailwind CSS
-- **Multi-language Support**: English and Hindi
-- **Google Maps Integration**: Location and reviews
-- **Contact Forms**: WhatsApp and phone integration
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Deployment
+## Learn More
 
-### Frontend (Vercel/Netlify)
-```bash
-cd frontend
-npm run build
-# Deploy dist/ folder
-```
+To learn more about Next.js, take a look at the following resources:
 
-### Backend (Railway/Heroku)
-```bash
-cd backend
-# Deploy backend folder
-```
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-## Environment Variables
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-### Backend (.env)
-```
-MONGODB_URI=your_mongodb_connection_string
-PORT=5000
-OUTSCRAPER_API_KEY=your_outscraper_key (optional)
-```
+## Deploy on Vercel
 
-### Frontend
-Update API base URL in `src/services/api.ts` for production.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-## Tech Stack
-
-- **Frontend**: React, TypeScript, Tailwind CSS, Vite
-- **Backend**: Node.js, Express, MongoDB, Mongoose
-- **Storage**: Cloudinary for images/videos
-- **Deployment**: Vercel (frontend), Railway (backend)
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
