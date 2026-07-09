@@ -63,6 +63,9 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
     },
   },
+  verification: {
+    google: "qYsCDN_-GI0iPUjgw50iDUmd-XJhyKY6XbrPta1UGxo",
+  },
 };
 
 export const viewport: Viewport = {

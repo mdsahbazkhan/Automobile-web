@@ -5,7 +5,7 @@ export const siteConfig = {
   tagline: "Jharkhand's Trusted Car Service & Repair Garage",
   description:
     "Kamal Automobile Workshop is a trusted car repair and service garage in Ranchi, Jharkhand, offering genuine spare parts, skilled mechanics, and transparent pricing for all major car brands.",
-  url: "https://www.kamalautomobileworkshop.in",
+  url: "https://automobile-web-three.vercel.app",
   founded: 1995,
   yearsOfExperience: 30,
   owner: {
