@@ -3,5 +3,7 @@ Allow: /
 
 Sitemap: https://automobile-web-three.vercel.app/sitemap.xml
 
+
 # Google Site Verification
 Host: https://automobile-web-three.vercel.app
+
