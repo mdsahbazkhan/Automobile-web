@@ -5,6 +5,7 @@ import Reveal from "@/components/ui/Reveal";
 import ownerPhoto from "@/assets/owner-kamal.jpg";
 import { siteConfig } from "@/lib/site-config";
 
+
 export default function OwnerSection() {
   return (
     <section className="bg-ink-100/50 py-20 sm:py-28">
